@@ -23,7 +23,8 @@
       ],
       "name": "Authentificateur",
       "summary": "Codes de double authentification, sans compte",
-      "description": "Codes de double authentification (TOTP et Steam) : scanne le QR code d'un site, ou saisis sa clé.\nLes clés sont chiffrées sur le téléphone et ne s'ouvrent qu'après son déverrouillage. Sauvegarde chiffrée par mot de passe, import depuis Google Authenticator, Aegis et 2FAS, transfert par QR code. Aucun accès à Internet."
+      "description": "Codes de double authentification (TOTP et Steam) : scanne le QR code d'un site, ou saisis sa clé.\nLes clés sont chiffrées sur le téléphone et ne s'ouvrent qu'après son déverrouillage. Sauvegarde chiffrée par mot de passe, import depuis Google Authenticator, Aegis et 2FAS, transfert par QR code. Aucun accès à Internet.",
+      "category": "Outils"
     },
     {
       "package": "fr.calcul",
@@ -46,7 +47,8 @@
       ],
       "name": "Calcul",
       "summary": "Calculatrice et convertisseur",
-      "description": "Calculatrice avec résultat en direct, pourcentages, mémoire, mode scientifique et historique ; convertisseur d'unités hors-ligne."
+      "description": "Calculatrice avec résultat en direct, pourcentages, mémoire, mode scientifique et historique ; convertisseur d'unités hors-ligne.",
+      "category": "Outils"
     },
     {
       "package": "fr.carte",
@@ -86,7 +88,8 @@
       ],
       "name": "Carte",
       "summary": "Carte, itinéraires et trajets, sans compte",
-      "description": "Carte OpenStreetMap avec ta position, la recherche d'adresses, tes lieux enregistrés et des itinéraires à pied, à vélo ou en voiture.\nEnregistre tes trajets (randonnée, vélo), même écran éteint, et exporte-les en GPX.\nTélécharge ta ville ou ta région pour t'en servir sans Internet."
+      "description": "Carte OpenStreetMap avec ta position, la recherche d'adresses, tes lieux enregistrés et des itinéraires à pied, à vélo ou en voiture.\nEnregistre tes trajets (randonnée, vélo), même écran éteint, et exporte-les en GPX.\nTélécharge ta ville ou ta région pour t'en servir sans Internet.",
+      "category": "Internet et cartes"
     },
     {
       "package": "fr.contacts",
@@ -112,7 +115,8 @@
       ],
       "name": "Contacts",
       "summary": "Carnet d'adresses",
-      "description": "Tes contacts avec groupes, doublons, anniversaires, import et export vCard."
+      "description": "Tes contacts avec groupes, doublons, anniversaires, import et export vCard.",
+      "category": "Communication"
     },
     {
       "package": "fr.galerie",
@@ -135,7 +139,8 @@
       ],
       "name": "Galerie",
       "summary": "Photos et vidéos",
-      "description": "Tes photos et vidéos par date et par album, avec corbeille, partage et retouche simple (rotation, recadrage)."
+      "description": "Tes photos et vidéos par date et par album, avec corbeille, partage et retouche simple (rotation, recadrage).",
+      "category": "Multimédia"
     },
     {
       "package": "fr.horloge",
@@ -158,7 +163,8 @@
       ],
       "name": "Horloge",
       "summary": "Réveils, horloges du monde, minuteur et chrono",
-      "description": "Réveils qui sonnent même en veille ou téléphone verrouillé : sonnerie du téléphone ou fichier audio, volume progressif, vibreur, rappel, jours de la semaine.\nHorloges du monde, minuteur avec notification et chronomètre avec tours."
+      "description": "Réveils qui sonnent même en veille ou téléphone verrouillé : sonnerie du téléphone ou fichier audio, volume progressif, vibreur, rappel, jours de la semaine.\nHorloges du monde, minuteur avec notification et chronomètre avec tours.",
+      "category": "Organisation"
     },
     {
       "package": "fr.lecture",
@@ -183,7 +189,8 @@
       ],
       "name": "Lecture",
       "summary": "Liseuse EPUB hors ligne",
-      "description": "Lis tes livres EPUB, reprends où tu t'étais arrêté et règle la mise en page à ton goût."
+      "description": "Lis tes livres EPUB, reprends où tu t'étais arrêté et règle la mise en page à ton goût.",
+      "category": "Multimédia"
     },
     {
       "package": "fr.messages",
@@ -209,7 +216,8 @@
       ],
       "name": "Messages",
       "summary": "SMS et MMS",
-      "description": "L'app de messages de la suite : double SIM, envois programmés, réponse depuis la notification."
+      "description": "L'app de messages de la suite : double SIM, envois programmés, réponse depuis la notification.",
+      "category": "Communication"
     },
     {
       "package": "fr.musique",
@@ -235,7 +243,8 @@
       ],
       "name": "Musique",
       "summary": "Lecteur de musique hors ligne",
-      "description": "Écoute les MP3 du téléphone : albums, artistes, listes de lecture, sans connexion."
+      "description": "Écoute les MP3 du téléphone : albums, artistes, listes de lecture, sans connexion.",
+      "category": "Multimédia"
     },
     {
       "package": "fr.navigateur",
@@ -307,7 +316,8 @@
       ],
       "name": "Navigateur",
       "summary": "Navigateur web rapide et sans pub, sur le moteur de Firefox",
-      "description": "Onglets, navigation privée, favoris et historique, recherche DuckDuckGo (ou Qwant, Google, Ecosia, Startpage).\nBloqueur de pubs et de pisteurs intégré (uBlock Origin), téléchargements, partage, recherche dans la page, mode lecture et version ordinateur."
+      "description": "Onglets, navigation privée, favoris et historique, recherche DuckDuckGo (ou Qwant, Google, Ecosia, Startpage).\nBloqueur de pubs et de pisteurs intégré (uBlock Origin), téléchargements, partage, recherche dans la page, mode lecture et version ordinateur.",
+      "category": "Internet et cartes"
     },
     {
       "package": "fr.notes",
@@ -330,7 +340,8 @@
       ],
       "name": "Notes",
       "summary": "Notes et listes à cocher, sans compte",
-      "description": "Notes et listes à cocher, épinglées et colorées, recherche, archives et corbeille.\nPartage vers Notes depuis les autres apps, export et import de toutes les notes. Tout reste sur le téléphone."
+      "description": "Notes et listes à cocher, épinglées et colorées, recherche, archives et corbeille.\nPartage vers Notes depuis les autres apps, export et import de toutes les notes. Tout reste sur le téléphone.",
+      "category": "Organisation"
     },
     {
       "package": "fr.spotmarine",
@@ -380,7 +391,8 @@
       ],
       "name": "Prévisions",
       "summary": "Météo marine pour le kite, le wing, la planche et le surf",
-      "description": "Vent, rafales, houle et marées sur tes spots favoris, avec les prévisions des prochains jours."
+      "description": "Vent, rafales, houle et marées sur tes spots favoris, avec les prévisions des prochains jours.",
+      "category": "Sport et plein air"
     },
     {
       "package": "fr.reglages",
@@ -408,7 +420,8 @@
       ],
       "name": "Réglages",
       "summary": "Thème et réglages communs à toute la suite",
-      "description": "Le seul endroit pour choisir le thème et la couleur de toutes les apps de la suite. Apps par défaut, notifications, mises à jour, et accès aux Paramètres d'Android."
+      "description": "Le seul endroit pour choisir le thème et la couleur de toutes les apps de la suite. Apps par défaut, notifications, mises à jour, et accès aux Paramètres d'Android.",
+      "category": "Système"
     },
     {
       "package": "fr.store",
@@ -434,7 +447,8 @@
       ],
       "name": "Store",
       "summary": "Installe et met à jour les apps de la suite",
-      "description": "Installe les apps de la suite et garde-les à jour. Vérification quotidienne, canal bêta pour les versions en avance."
+      "description": "Installe les apps de la suite et garde-les à jour. Vérification quotidienne, canal bêta pour les versions en avance.",
+      "category": "Système"
     },
     {
       "package": "fr.seances",
@@ -460,7 +474,8 @@
       ],
       "name": "Séances",
       "summary": "Carnet de musculation",
-      "description": "Programmes, minuteur de repos et records : note chaque séance et suis tes progrès."
+      "description": "Programmes, minuteur de repos et records : note chaque séance et suis tes progrès.",
+      "category": "Sport et plein air"
     },
     {
       "package": "fr.taches",
@@ -483,7 +498,8 @@
       ],
       "name": "Tâches",
       "summary": "Tâches du jour, rappels et listes, sans compte",
-      "description": "Les tâches du jour et celles en retard, des listes par projet, des échéances et des rappels avec « Fait » et « Plus tard ».\nTâches qui se répètent (chaque jour, en semaine, chaque mois…). Tout reste sur le téléphone."
+      "description": "Les tâches du jour et celles en retard, des listes par projet, des échéances et des rappels avec « Fait » et « Plus tard ».\nTâches qui se répètent (chaque jour, en semaine, chaque mois…). Tout reste sur le téléphone.",
+      "category": "Organisation"
     },
     {
       "package": "fr.telephone",
@@ -509,7 +525,8 @@
       ],
       "name": "Téléphone",
       "summary": "Appels, journal et filtrage",
-      "description": "L'app d'appel de la suite : journal, clavier avec recherche T9, filtrage du démarchage, double appel."
+      "description": "L'app d'appel de la suite : journal, clavier avec recherche T9, filtrage du démarchage, double appel.",
+      "category": "Communication"
     },
     {
       "package": "fr.epure.launcher",
@@ -540,7 +557,17 @@
       ],
       "name": "Épure",
       "summary": "Écran d'accueil sombre et léger",
-      "description": "Un écran d'accueil épuré : la liste de tes apps, rien de plus, dans le thème de la suite."
+      "description": "Un écran d'accueil épuré : la liste de tes apps, rien de plus, dans le thème de la suite.",
+      "category": "Système"
     }
+  ],
+  "categories": [
+    "Communication",
+    "Organisation",
+    "Outils",
+    "Multimédia",
+    "Internet et cartes",
+    "Sport et plein air",
+    "Système"
   ]
 }
