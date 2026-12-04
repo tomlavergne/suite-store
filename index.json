@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "crashUrl": "",
+  "apps": [
+    {
+      "package": "fr.auth",
+      "releases": [
+        {
+          "versionCode": 27,
+          "versionName": "1.0 (b2badcd)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.auth-27/fr.auth-27.apk",
+          "size": 1919123,
+          "sha256": "3e3ff12057b2fd912f028e8fb1405596e09c7f0595eb368e31bf46a6f4122f9a",
+          "date": "2026-12-04",
+          "commit": "b2badcd05784723a8fd78bf1c025f9bf7b2b5a4c",
+          "changes": [
+            "App Authentificateur"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Authentificateur",
+      "summary": "Codes de double authentification, sans compte",
+      "description": "Codes de double authentification (TOTP et Steam) : scanne le QR code d'un site, ou saisis sa clé.\nLes clés sont chiffrées sur le téléphone et ne s'ouvrent qu'après son déverrouillage. Sauvegarde chiffrée par mot de passe, import depuis Google Authenticator, Aegis et 2FAS, transfert par QR code. Aucun accès à Internet."
+    },
+    {
+      "package": "fr.spotmarine",
+      "releases": [
+        {
+          "versionCode": 27,
+          "versionName": "1.0 (b2badcd)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.spotmarine-27/fr.spotmarine-27-arm64-v8a.apk",
+          "size": 6798878,
+          "sha256": "b72622097e28cb49a96b73f469136eb1cdcd494be8183604b43b9ea9981f742a",
+          "date": "2026-12-04",
+          "commit": "b2badcd05784723a8fd78bf1c025f9bf7b2b5a4c",
+          "changes": [
+            "Mise en place de l'app map",
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store",
+            "Mise en place de la vue conversation",
+            "Monorepo : configuration Gradle commune et thème partagé",
+            "Import de Previ dans apps/previ (avec son historique)"
+          ],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 27,
+          "versionName": "1.0 (b2badcd)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.spotmarine-27/fr.spotmarine-27-armeabi-v7a.apk",
+          "size": 6241950,
+          "sha256": "cd0a2c91d9f5b51193bd5a38cf68f70985ef0c9d6f1e4a54e3b8f8942d43e839",
+          "date": "2026-12-04",
+          "commit": "b2badcd05784723a8fd78bf1c025f9bf7b2b5a4c",
+          "changes": [
+            "Mise en place de l'app map",
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store",
+            "Mise en place de la vue conversation",
+            "Monorepo : configuration Gradle commune et thème partagé",
+            "Import de Previ dans apps/previ (avec son historique)"
+          ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        }
+      ],
+      "name": "Prévisions",
+      "summary": "Météo marine pour le kite, le wing, la planche et le surf",
+      "description": "Vent, rafales, houle et marées sur tes spots favoris, avec les prévisions des prochains jours."
+    },
+    {
+      "package": "fr.seances",
+      "releases": [
+        {
+          "versionCode": 27,
+          "versionName": "1.0 (b2badcd)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.seances-27/fr.seances-27.apk",
+          "size": 2208243,
+          "sha256": "129d897088c485b3ae0034e937a9d66d15572ace555a376f1483628b509263fa",
+          "date": "2026-12-04",
+          "commit": "b2badcd05784723a8fd78bf1c025f9bf7b2b5a4c",
+          "changes": [
+            "App Galerie",
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store",
+            "Mise en place de la vue conversation"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Séances",
+      "summary": "Carnet de musculation",
+      "description": "Programmes, minuteur de repos et records : note chaque séance et suis tes progrès."
+    }
+  ]
+}
