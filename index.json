@@ -427,6 +427,21 @@
       "package": "fr.store",
       "releases": [
         {
+          "versionCode": 30,
+          "versionName": "1.0 (8314b3f)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.store-30/fr.store-30.apk",
+          "size": 2226264,
+          "sha256": "2d232a8d80bac91001544efac577c7f607c0c644aa2b95b2cc529bf94f639279",
+          "date": "2026-12-05",
+          "commit": "8314b3f1ab57ee9333062b3a13caf36d4f92aed5",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
