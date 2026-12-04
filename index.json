@@ -26,6 +26,273 @@
       "description": "Codes de double authentification (TOTP et Steam) : scanne le QR code d'un site, ou saisis sa clé.\nLes clés sont chiffrées sur le téléphone et ne s'ouvrent qu'après son déverrouillage. Sauvegarde chiffrée par mot de passe, import depuis Google Authenticator, Aegis et 2FAS, transfert par QR code. Aucun accès à Internet."
     },
     {
+      "package": "fr.calcul",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.calcul-29/fr.calcul-29.apk",
+          "size": 1982464,
+          "sha256": "605ea960a4fefdb732d3e7a3231294ecac7e3da55d471995ac734907408fc26d",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Calcul"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Calcul",
+      "summary": "Calculatrice et convertisseur",
+      "description": "Calculatrice avec résultat en direct, pourcentages, mémoire, mode scientifique et historique ; convertisseur d'unités hors-ligne."
+    },
+    {
+      "package": "fr.contacts",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.contacts-29/fr.contacts-29.apk",
+          "size": 2188043,
+          "sha256": "2b4c9f47618a0e04997795f6f82b39eb1952efd9d9b66d6829995b51a97a42e5",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Galerie",
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store",
+            "Mise en place de l'app contacts"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Contacts",
+      "summary": "Carnet d'adresses",
+      "description": "Tes contacts avec groupes, doublons, anniversaires, import et export vCard."
+    },
+    {
+      "package": "fr.galerie",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.galerie-29/fr.galerie-29.apk",
+          "size": 2135765,
+          "sha256": "efcb1c818c94f1c1b73e08ccf04dcbabcaef6c4ecff2211d80f995a6bad79123",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Galerie"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Galerie",
+      "summary": "Photos et vidéos",
+      "description": "Tes photos et vidéos par date et par album, avec corbeille, partage et retouche simple (rotation, recadrage)."
+    },
+    {
+      "package": "fr.horloge",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.horloge-29/fr.horloge-29.apk",
+          "size": 2103112,
+          "sha256": "14e55f8ebbee13de0ba8e488054418a6ba87f19ce2a5a5ce5cdd2f1d9a86313a",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Horloge"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Horloge",
+      "summary": "Réveils, horloges du monde, minuteur et chrono",
+      "description": "Réveils qui sonnent même en veille ou téléphone verrouillé : sonnerie du téléphone ou fichier audio, volume progressif, vibreur, rappel, jours de la semaine.\nHorloges du monde, minuteur avec notification et chronomètre avec tours."
+    },
+    {
+      "package": "fr.lecture",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.lecture-29/fr.lecture-29.apk",
+          "size": 2307267,
+          "sha256": "756cefb19709e0319dd27d68352bd7d5b1f970b2a8dc8cf82457ba7c20832272",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store",
+            "mise en place de la liseuse"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Lecture",
+      "summary": "Liseuse EPUB hors ligne",
+      "description": "Lis tes livres EPUB, reprends où tu t'étais arrêté et règle la mise en page à ton goût."
+    },
+    {
+      "package": "fr.messages",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.messages-29/fr.messages-29.apk",
+          "size": 2391298,
+          "sha256": "cb27d8486df03f14e5e60c7b167ad47878c4e1ba0e219e3ecbaddc456906baa7",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Galerie",
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store",
+            "Mise en place de la vue conversation"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Messages",
+      "summary": "SMS et MMS",
+      "description": "L'app de messages de la suite : double SIM, envois programmés, réponse depuis la notification."
+    },
+    {
+      "package": "fr.musique",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.musique-29/fr.musique-29.apk",
+          "size": 3143708,
+          "sha256": "80186161cbc154396eef7c8707d42cde6b5118e8bc820b341c6dc02d3b36c15a",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store",
+            "Monorepo : configuration Gradle commune et thème partagé",
+            "Import de MusicPlayer dans apps/musicplayer (avec son historique)"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Musique",
+      "summary": "Lecteur de musique hors ligne",
+      "description": "Écoute les MP3 du téléphone : albums, artistes, listes de lecture, sans connexion."
+    },
+    {
+      "package": "fr.navigateur",
+      "releases": [
+        {
+          "versionCode": 1000029,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 26,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-29/fr.navigateur-1000029-arm64-v8a.apk",
+          "size": 98558404,
+          "sha256": "32dc3c04f4d0133789291095d487df0098b6150526dd61a99398323e97c9424a",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Navigateur"
+          ],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 1000029,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 26,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-29/fr.navigateur-1000029-armeabi-v7a.apk",
+          "size": 95911494,
+          "sha256": "78e18265c766b0977ec34c64c1aab2535b9a97d64cdbe8bd67430ef2ccb10887",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Navigateur"
+          ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-29/fr.navigateur-29-arm64-v8a.apk",
+          "size": 93150030,
+          "sha256": "f235aa14a5255b7d6068b842357f6eb7f66fc6d0862e4a0d0ca762880c7d7627",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Navigateur"
+          ],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-29/fr.navigateur-29-armeabi-v7a.apk",
+          "size": 90584570,
+          "sha256": "2a7a8b2f7eba9f312de23023b628f11234c547e72c28f236b9ba26c133ed7dd0",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Navigateur"
+          ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        }
+      ],
+      "name": "Navigateur",
+      "summary": "Navigateur web rapide et sans pub, sur le moteur de Firefox",
+      "description": "Onglets, navigation privée, favoris et historique, recherche DuckDuckGo (ou Qwant, Google, Ecosia, Startpage).\nBloqueur de pubs et de pisteurs intégré (uBlock Origin), téléchargements, partage, recherche dans la page, mode lecture et version ordinateur."
+    },
+    {
+      "package": "fr.notes",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.notes-29/fr.notes-29.apk",
+          "size": 1861796,
+          "sha256": "1bc4c63fcdb3fc22208fd9da5937c3331683ad80b34c505cbf42ab6381377132",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "Apps Notes et Tâches"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Notes",
+      "summary": "Notes et listes à cocher, sans compte",
+      "description": "Notes et listes à cocher, épinglées et colorées, recherche, archives et corbeille.\nPartage vers Notes depuis les autres apps, export et import de toutes les notes. Tout reste sur le téléphone."
+    },
+    {
       "package": "fr.spotmarine",
       "releases": [
         {
@@ -76,6 +343,60 @@
       "description": "Vent, rafales, houle et marées sur tes spots favoris, avec les prévisions des prochains jours."
     },
     {
+      "package": "fr.reglages",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.reglages-29/fr.reglages-29.apk",
+          "size": 1787073,
+          "sha256": "f0e61a91f4f2fb4a9cdc8cd0eb314c643ea47fee3f6d46e7ec1ce74343fdd2f5",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "Réglages : bascule clair/sombre (tuile du volet, demande d'Épure)",
+            "App Navigateur",
+            "App Horloge",
+            "App Calcul",
+            "App Galerie",
+            "App Réglages : thème unique de la suite"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Réglages",
+      "summary": "Thème et réglages communs à toute la suite",
+      "description": "Le seul endroit pour choisir le thème et la couleur de toutes les apps de la suite. Apps par défaut, notifications, mises à jour, et accès aux Paramètres d'Android."
+    },
+    {
+      "package": "fr.store",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.store-29/fr.store-29.apk",
+          "size": 2224232,
+          "sha256": "bd267fab665826bf6ad5b107fcefb3ef3ea1b3b92fd7002c435bc8fed945649c",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "Store : catalogue joignable sous Android 6",
+            "Store : mode Device Owner (masquer les apps Google, installations silencieuses)",
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Store",
+      "summary": "Installe et met à jour les apps de la suite",
+      "description": "Installe les apps de la suite et garde-les à jour. Vérification quotidienne, canal bêta pour les versions en avance."
+    },
+    {
       "package": "fr.seances",
       "releases": [
         {
@@ -100,6 +421,86 @@
       "name": "Séances",
       "summary": "Carnet de musculation",
       "description": "Programmes, minuteur de repos et records : note chaque séance et suis tes progrès."
+    },
+    {
+      "package": "fr.taches",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.taches-29/fr.taches-29.apk",
+          "size": 1934062,
+          "sha256": "b3b1fcbc603c126b3aae5f328ff925fd3dcf5708f0a7f9bcc185257ae112cd94",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "Apps Notes et Tâches"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Tâches",
+      "summary": "Tâches du jour, rappels et listes, sans compte",
+      "description": "Les tâches du jour et celles en retard, des listes par projet, des échéances et des rappels avec « Fait » et « Plus tard ».\nTâches qui se répètent (chaque jour, en semaine, chaque mois…). Tout reste sur le téléphone."
+    },
+    {
+      "package": "fr.telephone",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.telephone-29/fr.telephone-29.apk",
+          "size": 2172197,
+          "sha256": "956c3328a9f8d87ed896ebfd4e5d7ac994cde27e98336f3668336b35013a0cbc",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "App Galerie",
+            "App Réglages : thème unique de la suite",
+            "Mise en place du store",
+            "Mise en place de l'app contacts"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Téléphone",
+      "summary": "Appels, journal et filtrage",
+      "description": "L'app d'appel de la suite : journal, clavier avec recherche T9, filtrage du démarchage, double appel."
+    },
+    {
+      "package": "fr.epure.launcher",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.epure.launcher-29/fr.epure.launcher-29.apk",
+          "size": 1762824,
+          "sha256": "0cd138963f0fb4218bee626cffca1b71108422dc1077c43728b95cd8cf355142",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "Épure : les apps masquées sans tiroir reviennent dans le tiroir",
+            "Rehabilitation du tiroir",
+            "Épure : sans tiroir, pages, 2 à 5 colonnes, bascule clair/sombre des apps",
+            "Thème : curseurs et sélection dans la couleur d'accent",
+            "App Réglages : thème unique de la suite",
+            "Launcher : mise à jour des icônes (Launcher@48826c3)",
+            "Mise en place du store",
+            "Monorepo : configuration Gradle commune et thème partagé",
+            "Import de Launcher dans apps/launcher (avec son historique)"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Épure",
+      "summary": "Écran d'accueil sombre et léger",
+      "description": "Un écran d'accueil épuré : la liste de tes apps, rien de plus, dans le thème de la suite."
     }
   ]
 }
