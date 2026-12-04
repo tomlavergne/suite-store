@@ -49,6 +49,46 @@
       "description": "Calculatrice avec résultat en direct, pourcentages, mémoire, mode scientifique et historique ; convertisseur d'unités hors-ligne."
     },
     {
+      "package": "fr.carte",
+      "releases": [
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "beta",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.carte-29/fr.carte-29-arm64-v8a.apk",
+          "size": 7590002,
+          "sha256": "7117dce2962101dd9b7720a675344084f904fcfed06530eb05ddd5eb8f69a404",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "Mise en place de l'app map"
+          ],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 29,
+          "versionName": "1.0 (df3791d)",
+          "channel": "beta",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.carte-29/fr.carte-29-armeabi-v7a.apk",
+          "size": 6852472,
+          "sha256": "5b2eb681f7cacd96d7435fc31692f19736c9f90dcfd7796d54e8e4e59be73d41",
+          "date": "2026-12-04",
+          "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
+          "changes": [
+            "Mise en place de l'app map"
+          ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        }
+      ],
+      "name": "Carte",
+      "summary": "Carte, itinéraires et trajets, sans compte",
+      "description": "Carte OpenStreetMap avec ta position, la recherche d'adresses, tes lieux enregistrés et des itinéraires à pied, à vélo ou en voiture.\nEnregistre tes trajets (randonnée, vélo), même écran éteint, et exporte-les en GPX.\nTélécharge ta ville ou ta région pour t'en servir sans Internet."
+    },
+    {
       "package": "fr.contacts",
       "releases": [
         {
