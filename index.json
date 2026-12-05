@@ -223,6 +223,31 @@
       "removable": true
     },
     {
+      "package": "fr.habitudes",
+      "releases": [
+        {
+          "versionCode": 36,
+          "versionName": "1.0 (7cfe368)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.habitudes-36/fr.habitudes-36.apk",
+          "size": 2023113,
+          "sha256": "abe072c101d3c4fb4df0abe359ae06440f36f4faa3a7adb3d61bef58813a688a",
+          "date": "2026-12-05",
+          "commit": "7cfe36811fc3932633a72584253d34c6a4b47c34",
+          "changes": [
+            "App Habitudes"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Habitudes",
+      "summary": "Suivre ses habitudes jour après jour : séries, calendrier, rappels",
+      "description": "Des habitudes à cocher chaque jour, certains jours, ou quelques fois par semaine ou par mois ; avec une quantité (8 verres d'eau, 20 pages) ou à éviter (on note les écarts).\nLes 7 derniers jours d'un coup d'œil, séries en cours et record, taux de réussite, calendrier du mois et de l'année. Rappels avec « Fait » et bilan du soir. Tout reste sur le téléphone.",
+      "category": "Organisation",
+      "removable": true
+    },
+    {
       "package": "fr.horloge",
       "releases": [
         {
