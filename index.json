@@ -173,6 +173,31 @@
       "removable": true
     },
     {
+      "package": "fr.fichiers",
+      "releases": [
+        {
+          "versionCode": 34,
+          "versionName": "1.0 (c2ae51f)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.fichiers-34/fr.fichiers-34.apk",
+          "size": 1949890,
+          "sha256": "4b4815dfeec71db814df95e0ea6e3be5631db101f15985f7677a7e4ec33e92a0",
+          "date": "2026-12-05",
+          "commit": "c2ae51fa73022c6072ad95f1494161c3713caef5",
+          "changes": [
+            "App Fichiers"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Fichiers",
+      "summary": "Parcourir, ranger et faire de la place, avec une corbeille",
+      "description": "Tes fichiers par catégorie (images, vidéos, audio, documents, téléchargements, applications), par dossier ou par date, en liste ou en grille.\nCopier, déplacer, renommer, partager, corbeille de 30 jours, recherche par nom. « Faire de la place » montre les plus gros fichiers et dossiers et les doublons. Carte SD et clé USB, et choix de fichiers pour les autres apps.",
+      "category": "Outils",
+      "removable": true
+    },
+    {
       "package": "fr.galerie",
       "releases": [
         {
