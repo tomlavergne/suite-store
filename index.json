@@ -455,6 +455,31 @@
       "removable": true
     },
     {
+      "package": "fr.outils",
+      "releases": [
+        {
+          "versionCode": 35,
+          "versionName": "1.0 (bba9b12)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.outils-35/fr.outils-35.apk",
+          "size": 1863241,
+          "sha256": "ef4998a14c2a9dca691af4ce73f0821a9777ef709304653ae1e17cf5afd983aa",
+          "date": "2026-12-05",
+          "commit": "bba9b12877789ea2536861908b2f89614ba39ac4",
+          "changes": [
+            "Apps Lampe et Outils"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Outils",
+      "summary": "Boussole, niveau, loupe, sonomètre, règle et rapporteur",
+      "description": "Six outils dans une seule app, sur un écran de tuiles : boussole (nord vrai si une position est connue), niveau à bulle à plat ou debout, loupe avec zoom, lampe et image figée, sonomètre avec minimum, moyenne et maximum, règle en centimètres et en pouces, rapporteur posé, à l'écran ou sur l'image de la caméra.\nRien n'est photographié ni enregistré, et rien ne quitte le téléphone.",
+      "category": "Outils",
+      "removable": true
+    },
+    {
       "package": "fr.spotmarine",
       "releases": [
         {
