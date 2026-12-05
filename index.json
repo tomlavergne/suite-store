@@ -3,6 +3,31 @@
   "crashUrl": "",
   "apps": [
     {
+      "package": "fr.agenda",
+      "releases": [
+        {
+          "versionCode": 32,
+          "versionName": "1.0 (ec8abcb)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.agenda-32/fr.agenda-32.apk",
+          "size": 2093691,
+          "sha256": "23c02e1bc705cb27a16c04edf7e6b38c4d6b840367bfe22c8d197e4bd217abd1",
+          "date": "2026-12-05",
+          "commit": "ec8abcbc9df56579915f895428f25fee553745fe",
+          "changes": [
+            "App Agenda"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Agenda",
+      "summary": "Mois, semaine et planning, rappels et abonnements iCal",
+      "description": "Les événements du calendrier du téléphone en vues Mois, Semaine et Planning, avec rappels, répétitions, lieu et notes, et plusieurs agendas en couleur.\nAbonnement à un agenda en ligne (adresse iCal) et import de fichiers .ics. Jours fériés français, anniversaires des contacts et tâches à échéance de l'app Tâches.",
+      "category": "Organisation",
+      "removable": true
+    },
+    {
       "package": "fr.auth",
       "releases": [
         {
@@ -525,6 +550,22 @@
     {
       "package": "fr.taches",
       "releases": [
+        {
+          "versionCode": 32,
+          "versionName": "1.0 (ec8abcb)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.taches-32/fr.taches-32.apk",
+          "size": 1935207,
+          "sha256": "0747b42ae65e60a19a5b711e4cae5dd6eca8774bb9b0c6d8f72489cf58433794",
+          "date": "2026-12-05",
+          "commit": "ec8abcbc9df56579915f895428f25fee553745fe",
+          "changes": [
+            "App Agenda",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
         {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
