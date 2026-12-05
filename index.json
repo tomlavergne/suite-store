@@ -248,6 +248,31 @@
       "removable": true
     },
     {
+      "package": "fr.lampe",
+      "releases": [
+        {
+          "versionCode": 35,
+          "versionName": "1.0 (bba9b12)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.lampe-35/fr.lampe-35.apk",
+          "size": 1758151,
+          "sha256": "8d4efd13f18548550a5136a15b31b8fb0b7c2f49937f09782db670003a0f949e",
+          "date": "2026-12-05",
+          "commit": "bba9b12877789ea2536861908b2f89614ba39ac4",
+          "changes": [
+            "Apps Lampe et Outils"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Lampe",
+      "summary": "Lampe torche qui s'allume dès l'ouverture, avec SOS et écran blanc",
+      "description": "La lampe s'allume dès qu'on ouvre l'app ; un gros bouton pour l'éteindre. Intensité réglable sur les téléphones qui le permettent, stroboscope de 1 à 10 éclairs par seconde et SOS en morse.\nAussi depuis les réglages rapides (tuile) ou d'un appui long sur l'icône. Écran blanc, chaud ou rouge pour s'éclairer doucement. Une notification permet d'éteindre la lampe depuis n'importe où.",
+      "category": "Outils",
+      "removable": true
+    },
+    {
       "package": "fr.lecture",
       "releases": [
         {
