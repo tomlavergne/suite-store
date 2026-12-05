@@ -148,6 +148,31 @@
       "removable": true
     },
     {
+      "package": "fr.dictaphone",
+      "releases": [
+        {
+          "versionCode": 33,
+          "versionName": "1.0 (9c7a835)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.dictaphone-33/fr.dictaphone-33.apk",
+          "size": 1859462,
+          "sha256": "34129ce6d04b7a08a5113a04336c4e5ab389bd4eeb0fd660d3c8a9949ca2a1f9",
+          "date": "2026-12-05",
+          "commit": "9c7a835fe8f069d59a87ea2bdc89aeb0de4999bd",
+          "changes": [
+            "App Dictaphone"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Dictaphone",
+      "summary": "Enregistrer sa voix, avec pause, écoute et coupe",
+      "description": "Un gros bouton pour enregistrer, même écran éteint, avec pause et reprise ; un appel met l'enregistrement en pause.\nÉcoute avec forme d'onde, saut de 10 secondes et vitesse réglable. Renommer, partager, exporter, couper le début ou la fin, corbeille de 30 jours. Tout reste sur le téléphone.",
+      "category": "Outils",
+      "removable": true
+    },
+    {
       "package": "fr.galerie",
       "releases": [
         {
