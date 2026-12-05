@@ -6,6 +6,19 @@
       "package": "fr.agenda",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.agenda-38/fr.agenda-38.apk",
+          "size": 2093653,
+          "sha256": "a86cdf78baa1381f4fb35ee06ed49c8d7834afc6e308dba0874ffc7713568352",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -45,6 +58,19 @@
     {
       "package": "fr.auth",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.auth-38/fr.auth-38.apk",
+          "size": 1919204,
+          "sha256": "80a7a000da57e123815656d44a3b971c296d8ede04dc8932b7478f58c824a068",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -87,6 +113,19 @@
       "package": "fr.calcul",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.calcul-38/fr.calcul-38.apk",
+          "size": 1982817,
+          "sha256": "b81f3c26c87d12f89487d01f64fde60e2b0e2cafac3c2fbbe3c22faeb1b6813b",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -126,6 +165,34 @@
     {
       "package": "fr.carte",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.carte-38/fr.carte-38-arm64-v8a.apk",
+          "size": 7590170,
+          "sha256": "c815d9568b36a693f9c0a92b2b04ffae596b2d34a4fd18fd7976b429daa53990",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.carte-38/fr.carte-38-armeabi-v7a.apk",
+          "size": 6852641,
+          "sha256": "497a9d9a9aa2579c71706f80aa96c0534712d2373ab63cb37551985300bcfea7",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -201,6 +268,19 @@
       "package": "fr.contacts",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.contacts-38/fr.contacts-38.apk",
+          "size": 2188091,
+          "sha256": "82ef11fb6a9d598bb8eb2f475f716d985cce8eaf8bb34425ccc8881b9e01764f",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -245,6 +325,19 @@
       "package": "fr.dictaphone",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.dictaphone-38/fr.dictaphone-38.apk",
+          "size": 1859480,
+          "sha256": "a3db17d7313dac7882f6f317235626100988836af3edaaed9ab9dee0df60525c",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -283,6 +376,19 @@
       "package": "fr.fichiers",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.fichiers-38/fr.fichiers-38.apk",
+          "size": 1949843,
+          "sha256": "624ee07971d50df5189ce0cef5a825c67762c1906228802ced9c76f8a2c86b2b",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -320,6 +426,19 @@
     {
       "package": "fr.galerie",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.galerie-38/fr.galerie-38.apk",
+          "size": 2136036,
+          "sha256": "eef70184666ee0df9b9b0a1f5a8b1bf9c7060a83c04bd0c151ce13b30930361c",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -361,6 +480,19 @@
       "package": "fr.habitudes",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.habitudes-38/fr.habitudes-38.apk",
+          "size": 2023147,
+          "sha256": "91069832c6943a1710df8e67497298da8ec62b68610c8aff511fabca76d89259",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -398,6 +530,19 @@
     {
       "package": "fr.horloge",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.horloge-38/fr.horloge-38.apk",
+          "size": 2103113,
+          "sha256": "e641af04651c0c80326599b481b980c68d9e990d67c464f198003644bb57b9cf",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -439,6 +584,19 @@
       "package": "fr.lampe",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.lampe-38/fr.lampe-38.apk",
+          "size": 1758134,
+          "sha256": "9ac00b4b086568d0a8131621fa0082cb815d5b2b1a8734b834a8ebdbc4e4f8f6",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -476,6 +634,19 @@
     {
       "package": "fr.lecture",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.lecture-38/fr.lecture-38.apk",
+          "size": 2307222,
+          "sha256": "21269fa98511dd4b0f0707d9027233657851ee6d56cd108740f5877b4c8f21f0",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -516,8 +687,46 @@
       "removable": true
     },
     {
+      "package": "fr.mail",
+      "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.mail-38/fr.mail-38.apk",
+          "size": 2376377,
+          "sha256": "7edf6451aff000923bf0b1bcc615cfba225da756294fe7e89022976fc3d90241",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [
+            "App Mail"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Mail",
+      "summary": "Messagerie : plusieurs comptes, fils de discussion, hors ligne",
+      "description": "Lire et écrire tes e-mails avec n'importe quelle adresse (IMAP et SMTP), Gmail et Outlook compris. Les messages sont regroupés en fils de discussion, lisibles sans réseau, et la boîte de réception unifiée rassemble tous tes comptes.\nRépondre, transférer, brouillons, annulation de l'envoi et envoi programmé. Pièces jointes, recherche, dossiers, étoiles. Les images distantes, qui peuvent servir à te pister, sont bloquées tant que tu ne les demandes pas.",
+      "category": "Communication",
+      "removable": true
+    },
+    {
       "package": "fr.messages",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.messages-38/fr.messages-38.apk",
+          "size": 2391249,
+          "sha256": "e7121626d99131a5997e27e2f64a3f80f69c6e95ff445dd536c43aa13bf28433",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -563,6 +772,19 @@
       "package": "fr.musique",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.musique-38/fr.musique-38.apk",
+          "size": 3143896,
+          "sha256": "8592f4a7536f651050a7e7974956a3d72f52e251e39e5b8f7f43fe0ff37121d4",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -606,6 +828,34 @@
     {
       "package": "fr.navigateur",
       "releases": [
+        {
+          "versionCode": 1000038,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 26,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-38/fr.navigateur-1000038-arm64-v8a.apk",
+          "size": 98558496,
+          "sha256": "1e13152106b69786e401809285549c6bec7e623ab05e1a9b90bac6a7a95ca512",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 1000038,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 26,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-38/fr.navigateur-1000038-armeabi-v7a.apk",
+          "size": 95911590,
+          "sha256": "ef6d35708c3eeaca304beb65f7372c2fbc8baf7ad7d425dcc3f2faf547479d5c",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
         {
           "versionCode": 1000037,
           "versionName": "1.0 (8dc863d)",
@@ -667,6 +917,34 @@
           "changes": [
             "App Navigateur"
           ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-38/fr.navigateur-38-arm64-v8a.apk",
+          "size": 93150173,
+          "sha256": "0895fafa015625daa01f18fa17a9ae2de06c6efd645dfdc79396a3fd0549318b",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-38/fr.navigateur-38-armeabi-v7a.apk",
+          "size": 90584702,
+          "sha256": "9e1c5f72d196b4a5d924b94314057657da13533665453bbd706b2b08f8422cea",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
           "withdrawn": false,
           "abi": "armeabi-v7a"
         },
@@ -745,6 +1023,19 @@
       "package": "fr.notes",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.notes-38/fr.notes-38.apk",
+          "size": 1861807,
+          "sha256": "c73aed6391b582b5b6ae45d9b3affd45f51448e6798dc209435b722c2e48cc4b",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -786,6 +1077,19 @@
       "package": "fr.outils",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.outils-38/fr.outils-38.apk",
+          "size": 1863310,
+          "sha256": "18beaaf8ef527b2495674baee94554571699238d5c1a9fc63c8c186d64bcdce0",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -824,6 +1128,19 @@
       "package": "fr.photo",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.photo-38/fr.photo-38.apk",
+          "size": 2963569,
+          "sha256": "6a3e3c308c4a2bc4920d43c0a6715976960888237ca9ef7bc70c320cd51df901",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -848,6 +1165,34 @@
     {
       "package": "fr.spotmarine",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.spotmarine-38/fr.spotmarine-38-arm64-v8a.apk",
+          "size": 6798982,
+          "sha256": "607ae80f161435de9125ebe6fa4a3c43bd6852b7ba918602390018800dd8f650",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.spotmarine-38/fr.spotmarine-38-armeabi-v7a.apk",
+          "size": 6242062,
+          "sha256": "223fd790b22abc136ceaca51e6d2787ede3fc25e6872bf0b243e82f2d7cd47cf",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -933,6 +1278,19 @@
       "package": "fr.reglages",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.reglages-38/fr.reglages-38.apk",
+          "size": 1787074,
+          "sha256": "9b5b7d34717cc09489f33a5455c613321086000681715436d699f6ca555faf2c",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -978,6 +1336,19 @@
     {
       "package": "fr.store",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.store-38/fr.store-38.apk",
+          "size": 2226913,
+          "sha256": "28f7fdb45853c4264d4ef3adf043dbc29e7a89619186d5fa3c0a231208c8f104",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -1052,6 +1423,19 @@
       "package": "fr.seances",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.seances-38/fr.seances-38.apk",
+          "size": 2208259,
+          "sha256": "0ad5541eaff614c4f09bda17bb59d38072b6b1840065772380757c717181a9d7",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -1094,6 +1478,19 @@
     {
       "package": "fr.taches",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.taches-38/fr.taches-38.apk",
+          "size": 1935272,
+          "sha256": "3d43c871d129d850f7ad4a8d87205808c8ccf053444dbed52298ee3982873ffb",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
@@ -1149,6 +1546,19 @@
       "package": "fr.telephone",
       "releases": [
         {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.telephone-38/fr.telephone-38.apk",
+          "size": 2172213,
+          "sha256": "73820f891191930b962ed40043e6e266121309f740f0b4c84e4c064f53494f46",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
           "channel": "stable",
@@ -1192,6 +1602,19 @@
     {
       "package": "fr.epure.launcher",
       "releases": [
+        {
+          "versionCode": 38,
+          "versionName": "1.0 (ac748e0)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.epure.launcher-38/fr.epure.launcher-38.apk",
+          "size": 1763348,
+          "sha256": "0a402dca957fc8f1930e0f5580794de91aa63fa569b8795a728b5de5da328204",
+          "date": "2026-12-05",
+          "commit": "ac748e02871d5bbd853a1e6fcd0e915ccd275d8b",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 37,
           "versionName": "1.0 (8dc863d)",
