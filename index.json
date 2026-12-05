@@ -6,6 +6,21 @@
       "package": "fr.agenda",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.agenda-37/fr.agenda-37.apk",
+          "size": 2093640,
+          "sha256": "8af6f82aa1c2870e1d90dc95dfc1da40fedff9342fe4407de2cb6a6ed379849e",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 32,
           "versionName": "1.0 (ec8abcb)",
           "channel": "stable",
@@ -30,6 +45,22 @@
     {
       "package": "fr.auth",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.auth-37/fr.auth-37.apk",
+          "size": 1919199,
+          "sha256": "65e01f035e9eb799bac43eb1b3f772708ed61a3e3c30c7355d3ecdb91e1c51cb",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
         {
           "versionCode": 27,
           "versionName": "1.0 (b2badcd)",
@@ -56,6 +87,21 @@
       "package": "fr.calcul",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.calcul-37/fr.calcul-37.apk",
+          "size": 1982822,
+          "sha256": "32575eba71f74d3b3887fa214b917dc1ccee8ff5bfbfb76b5f3ecb84dcb3a7fc",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -80,6 +126,38 @@
     {
       "package": "fr.carte",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.carte-37/fr.carte-37-arm64-v8a.apk",
+          "size": 7590168,
+          "sha256": "bd64dd85dd13989c69143c3daef05d424649db0da80230a4d6d4600f9e446706",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.carte-37/fr.carte-37-armeabi-v7a.apk",
+          "size": 6852628,
+          "sha256": "bc7cac5342d08b8f2ed8cfa75089b6d5adccb7d18adeb4ad415790d66b43cf2f",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
         {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
@@ -123,6 +201,22 @@
       "package": "fr.contacts",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.contacts-37/fr.contacts-37.apk",
+          "size": 2188080,
+          "sha256": "2543b10b67497686ac3922957b27a0cd7a2fa4d0ed7ff1e09648ee258cbca638",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -151,6 +245,19 @@
       "package": "fr.dictaphone",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.dictaphone-37/fr.dictaphone-37.apk",
+          "size": 1859473,
+          "sha256": "d2684735bfef9fdd7408f66060dbe6d2c35a16e17f736a745aa869220c19c030",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 33,
           "versionName": "1.0 (9c7a835)",
           "channel": "stable",
@@ -175,6 +282,19 @@
     {
       "package": "fr.fichiers",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.fichiers-37/fr.fichiers-37.apk",
+          "size": 1949842,
+          "sha256": "e692ae522a3bd5f3259b145210ee72b20094e92338d101b796a54e4e12828e84",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 34,
           "versionName": "1.0 (c2ae51f)",
@@ -201,6 +321,21 @@
       "package": "fr.galerie",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.galerie-37/fr.galerie-37.apk",
+          "size": 2136037,
+          "sha256": "6bff0832c4a36de427a4fd5f3cf19912e584a51e8faac53797fd0c6c196d2ddd",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -225,6 +360,19 @@
     {
       "package": "fr.habitudes",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.habitudes-37/fr.habitudes-37.apk",
+          "size": 2023153,
+          "sha256": "eafb76c70b7cac7e39f6c993a6e25e3e6c14a5aa339da0e078fffa814b0f824b",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 36,
           "versionName": "1.0 (7cfe368)",
@@ -251,6 +399,21 @@
       "package": "fr.horloge",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.horloge-37/fr.horloge-37.apk",
+          "size": 2103117,
+          "sha256": "d8f1fe6b38bc488f34ba84466395fcf21dac4bd8caf9c9f0f6db89371acb2b94",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -276,6 +439,19 @@
       "package": "fr.lampe",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.lampe-37/fr.lampe-37.apk",
+          "size": 1758136,
+          "sha256": "181b8c01c97b35d111015b3c8266e1651ccbb146732c15a5e200ee509e50338d",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 35,
           "versionName": "1.0 (bba9b12)",
           "channel": "stable",
@@ -300,6 +476,21 @@
     {
       "package": "fr.lecture",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.lecture-37/fr.lecture-37.apk",
+          "size": 2307238,
+          "sha256": "1e00004c0b49fc52c93b7bffebfd322715efd71472d3144441af540188ab3142",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
         {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
@@ -327,6 +518,22 @@
     {
       "package": "fr.messages",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.messages-37/fr.messages-37.apk",
+          "size": 2391254,
+          "sha256": "5182546caf65021ba9eba058f727fd173467b5fa420bf2dd5644b738ff7deceb",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
         {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
@@ -356,6 +563,22 @@
       "package": "fr.musique",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.musique-37/fr.musique-37.apk",
+          "size": 3143898,
+          "sha256": "d71ee28eb9f6628e97bce7c928e24fbc0e46717f6a1ae109fb11e2b972825146",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -384,6 +607,38 @@
       "package": "fr.navigateur",
       "releases": [
         {
+          "versionCode": 1000037,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 26,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-37/fr.navigateur-1000037-arm64-v8a.apk",
+          "size": 98558496,
+          "sha256": "21bb255b00b7e35e6a2e332a1a8151b0bbd2796839cb7afeb090b5f676aa3f4d",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 1000037,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 26,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-37/fr.navigateur-1000037-armeabi-v7a.apk",
+          "size": 95911590,
+          "sha256": "e3bfdcc3791ba684fa401faee676c8110361b3212c361d7d458499ecc6f2eda1",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
+        {
           "versionCode": 1000029,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -411,6 +666,38 @@
           "commit": "df3791d044834c4d679b2a57ce0059be9fabe0de",
           "changes": [
             "App Navigateur"
+          ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-37/fr.navigateur-37-arm64-v8a.apk",
+          "size": 93150172,
+          "sha256": "9442dd0fbfa00c71af181d32adc4085f65f7fe8888e3bac048a19415ab59fdb3",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.navigateur-37/fr.navigateur-37-armeabi-v7a.apk",
+          "size": 90584703,
+          "sha256": "cb35b1466bab2f2583b2bc80c416a30c1fc44f0c67a5dd5f0ca4bb2f41071782",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
           ],
           "withdrawn": false,
           "abi": "armeabi-v7a"
@@ -458,6 +745,22 @@
       "package": "fr.notes",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.notes-37/fr.notes-37.apk",
+          "size": 1861788,
+          "sha256": "fbfe9f794549463d9dbe2ebc58b0c3cbadba41efe1da414c5031abe2c4b63da7",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -483,6 +786,19 @@
       "package": "fr.outils",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.outils-37/fr.outils-37.apk",
+          "size": 1863303,
+          "sha256": "e21eea9c5199efa7833361985e5896be1692b23f7a484efed6a4f552e1aa8187",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [],
+          "withdrawn": false
+        },
+        {
           "versionCode": 35,
           "versionName": "1.0 (bba9b12)",
           "channel": "stable",
@@ -505,8 +821,65 @@
       "removable": true
     },
     {
+      "package": "fr.photo",
+      "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.photo-37/fr.photo-37.apk",
+          "size": 2963568,
+          "sha256": "626838b2a1623c926c890f5abf80d7587c1d3d03cda3a607c71dbed1c424f55c",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent"
+          ],
+          "withdrawn": false
+        }
+      ],
+      "name": "Photo",
+      "summary": "Appareil photo : photos, vidéos et QR codes",
+      "description": "Prendre des photos et des vidéos, simplement : flash, minuteur, zoom à deux doigts, mise au point et exposition au toucher, formats 4:3, 16:9 et carré. Le bouton de volume déclenche, la vignette ouvre la Galerie.\nUn mode QR code lit les liens, réseaux Wi-Fi, contacts, numéros et e-mails. Aucune position enregistrée dans les photos.",
+      "category": "Multimédia",
+      "removable": true
+    },
+    {
       "package": "fr.spotmarine",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.spotmarine-37/fr.spotmarine-37-arm64-v8a.apk",
+          "size": 6798994,
+          "sha256": "0f64bfff9b4055fe22cd7349af76cc5ed2e499d15dc544350601de3f200b0c50",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false,
+          "abi": "arm64-v8a"
+        },
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.spotmarine-37/fr.spotmarine-37-armeabi-v7a.apk",
+          "size": 6242063,
+          "sha256": "99a4303c8d43a0b86c1aeb5ba0b438a832acd1153f69ff9ad5a99a3d220c7f82",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false,
+          "abi": "armeabi-v7a"
+        },
         {
           "versionCode": 27,
           "versionName": "1.0 (b2badcd)",
@@ -560,6 +933,22 @@
       "package": "fr.reglages",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.reglages-37/fr.reglages-37.apk",
+          "size": 1787074,
+          "sha256": "d597b7c37adea48dfe2878deef4b88e9dc5c934ea36614bd6990db1886a06d9f",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Réglages et Store ne se désinstallent plus",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -589,6 +978,21 @@
     {
       "package": "fr.store",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.store-37/fr.store-37.apk",
+          "size": 2226915,
+          "sha256": "f09ba50837d97ca44daf2fd983950c9c898a55bb9bf7eb4e171e9b78c671e814",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent"
+          ],
+          "withdrawn": false
+        },
         {
           "versionCode": 31,
           "versionName": "1.0 (6d3a84a)",
@@ -648,6 +1052,21 @@
       "package": "fr.seances",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.seances-37/fr.seances-37.apk",
+          "size": 2208262,
+          "sha256": "14fab67d63897a3fc84992358e79923f27185d0eeb3489884ee32af3109756b2",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 27,
           "versionName": "1.0 (b2badcd)",
           "channel": "stable",
@@ -675,6 +1094,19 @@
     {
       "package": "fr.taches",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.taches-37/fr.taches-37.apk",
+          "size": 1935269,
+          "sha256": "0cfe33280d543949d19f24d3ff7aa6a490286343dd8ba8ac37e8a34e8bde08af",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [],
+          "withdrawn": false
+        },
         {
           "versionCode": 32,
           "versionName": "1.0 (ec8abcb)",
@@ -717,6 +1149,22 @@
       "package": "fr.telephone",
       "releases": [
         {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.telephone-37/fr.telephone-37.apk",
+          "size": 2172206,
+          "sha256": "db76efaa425edc59bc351472037ce07b38b1785776efb5cf8ae5be571f18d30a",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
           "channel": "stable",
@@ -744,6 +1192,21 @@
     {
       "package": "fr.epure.launcher",
       "releases": [
+        {
+          "versionCode": 37,
+          "versionName": "1.0 (8dc863d)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.epure.launcher-37/fr.epure.launcher-37.apk",
+          "size": 1763355,
+          "sha256": "89934feef5cb1bbf77cfe2d074b35066e094d5c24a584bbc79557fae65113c9c",
+          "date": "2026-12-05",
+          "commit": "8dc863d6840398318fe06e6f449fd6c95ba85d23",
+          "changes": [
+            "App Photo, pas de corail hors couleur d'accent"
+          ],
+          "withdrawn": false
+        },
         {
           "versionCode": 31,
           "versionName": "1.0 (6d3a84a)",
