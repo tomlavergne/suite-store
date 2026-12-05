@@ -440,6 +440,21 @@
       "package": "fr.store",
       "releases": [
         {
+          "versionCode": 31,
+          "versionName": "1.0 (6d3a84a)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.store-31/fr.store-31.apk",
+          "size": 2226948,
+          "sha256": "60f686e02ee6ca8ac8a8ba78338a30189698453eee84a8c338f54bb2585d4fdb",
+          "date": "2026-12-05",
+          "commit": "6d3a84a7231d45a0a9b6301f43de584f75969651",
+          "changes": [
+            "Réglages et Store ne se désinstallent plus"
+          ],
+          "withdrawn": false
+        },
+        {
           "versionCode": 30,
           "versionName": "1.0 (8314b3f)",
           "channel": "stable",
@@ -563,6 +578,22 @@
     {
       "package": "fr.epure.launcher",
       "releases": [
+        {
+          "versionCode": 31,
+          "versionName": "1.0 (6d3a84a)",
+          "channel": "stable",
+          "minSdk": 23,
+          "url": "https://github.com/tomlavergne/suite-store/releases/download/fr.epure.launcher-31/fr.epure.launcher-31.apk",
+          "size": 1762912,
+          "sha256": "04b5147070badf60aebacf64d6225bb4a93fcbbd18bf86b97b0c44b26415dfab",
+          "date": "2026-12-05",
+          "commit": "6d3a84a7231d45a0a9b6301f43de584f75969651",
+          "changes": [
+            "Réglages et Store ne se désinstallent plus",
+            "Store : apps par catégories, icônes gardées après désinstallation"
+          ],
+          "withdrawn": false
+        },
         {
           "versionCode": 29,
           "versionName": "1.0 (df3791d)",
